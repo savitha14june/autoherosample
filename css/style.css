@@ -323,3 +323,36 @@ main {
     object-fit: cover;
     margin-bottom: 15px;
 }
+
+.form-group {
+  grid-template-columns: 150px 1fr; 
+  align-items: center;
+  gap: 15px;           
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.form-group label {
+  
+  width: 140px !important;
+  font-size: 15px;
+  font-weight: 600;
+  color: #4a5568;
+  text-align: right; 
+}
+
+.form-group input {
+  width: 300px;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+fieldset {
+  padding: 25px 30px !important; 
+  
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #ffffff;
+}

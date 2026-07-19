@@ -27,52 +27,59 @@
 </header>
 <main>
     <form action="#" method="post">
-        <div>
-            <label>VorName *
-                <input type="text" name="vorname" id="vorname" required>
-            </label>
-        </div>
-        <div>
-            <label>NachName *
-                <input type="text" name="nachname" id="nachname" required>
-            </label>
-        </div>
-        <div>
-            <label>Telefon *
-                <input type="tel" name="tel" id="tel" required>
-            </label>
-        </div>
-        <div>
-            <label>Adresse *
-                <input type="text" name="adresse" id="adresse" required>
-            </label>
-        </div>
-        <div>
-            <label for="merken">Auto Merken *</label>
-            <select id="merken" name="merken" required>
-                <option value="" disabled selected>— Bitte wählen —</option>
-                <option value="audi">Audi</option>
-                <option value="bmw">BMW</option>
-                <option value="mercedes">Mercedes Benz</option>
-                <option value="volkswagen">Volkswagen</option>
-            </select>
-        </div>
-        <div>
-            <label>Jahr *
-                <input type="number" name="jahr" id="jahr" required>
-            </label>
-        </div>
-        <div>
-            <label>Prise *
-                <input type="text" name="prise" id="prise" required>
-            </label>
-        </div>
-        <div>
-            <label>Bilder 
-                <input type="file" name="bild" id="bild" accept="image/*">
-            </label>
-        </div>
-    </form>
+        <fieldset class="form-section">
+            <legend>Auto Verkaufer</legend>
+
+            <div class="form-group">
+                <label>VorName *
+                    <input type="text" name="vorname" id="vorname" required>
+                </label>
+            </div>
+            <div class="form-group">
+                <label>NachName *
+                    <input type="text" name="nachname" id="nachname" required>
+                </label>
+            </div>
+            <div class="form-group">
+                <label>Telefon *
+                    <input type="tel" name="tel" id="tel" required>
+                </label>
+            </div>
+            <div class="form-group">
+                <label>Adresse *
+                    <input type="text" name="adresse" id="adresse" required>
+                </label>
+            </div>
+        </fieldset>
+        <fieldset class="form-section">
+            <legend>Auto</legend>
+            <div class="form-group">
+                <label for="merken">Auto Merken *</label>
+                <select id="merken" name="merken" required>
+                    <option value="" disabled selected>— Bitte wählen —</option>
+                    <option value="audi">Audi</option>
+                    <option value="bmw">BMW</option>
+                    <option value="mercedes">Mercedes Benz</option>
+                    <option value="volkswagen">Volkswagen</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Jahr *
+                    <input type="number" name="jahr" id="jahr" required>
+                </label>
+            </div>
+            <div class="form-group">
+                <label>Prise *
+                    <input type="text" name="prise" id="prise" required>
+                </label>
+            </div>
+            <div class="form-group">
+                <label>Bilder
+                    <input type="file" name="bild" id="bild" accept="image/*">
+                </label>
+            </div>
+        </fieldset>
+        </form>
 </main>
 <footer>
     <p>© 2026 AUTOHERO</p>
