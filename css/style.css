@@ -326,6 +326,7 @@ main {
 }
 
 .form-group {
+  display: grid;
   grid-template-columns: 150px 1fr; 
   align-items: center;
   gap: 15px;           
@@ -366,6 +367,13 @@ main {
   padding-bottom: 0.5rem;
 }
 
+.form-section select {
+  width: 300px;        
+  height: 38px;        
+  font-size: 12px;     
+  padding: 0 6px;      
+  box-sizing: border-box; 
+}
 
 .form-grid {
   display: grid;
@@ -387,7 +395,6 @@ main {
   width: 100%;
   box-sizing: border-box;
 }
-
 
 @media (max-width: 480px) {
   .form-grid {
