@@ -64,33 +64,35 @@
                 </tbody>
             </table>
         </section>
-        <section id="kontakt">
+        <section id="kontakt" class="form-section">
             <h3>Kontakt</h3>
             <!-- Kontakt section -->
+
             <form action="/submit" method="post">
-                <fieldset class="form-section">
-                    <legend>Nachricht</legend>
-                    <div>
-                        <label for="name">Name *</label>
-                        <input type="text" name="name" id="name" required minlength="2">
-                    </div>
-                    <div>
-                        <label for="email">E-mail *</label>
-                        <input type="email" name="email" id="email" required>
-                    </div>
-                    <div>
-                        <label for="tel">Telefon
-                            <input type="tel" name="tel" id="tel">
-                        </label>
-                    </div>
-                    <div>
-                        <label for="nachricht">Nachricht *
-                            <textarea name="nachricht" id="nachricht" rows="6" required></textarea>
-                        </label>
-                    </div>
-                    <button type="submit">Absenden</button>
-                </fieldset>
+
+
+                <div class="form-grid">
+                    <label for="name">Name *</label>
+                    <input type="text" name="name" id="name" required minlength="2">
+                </div>
+                <div class="form-grid">
+                    <label for="email">E-mail *</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div class="form-grid">
+                    <label for="tel">Telefon</label>
+                    <input type="tel" name="tel" id="tel">
+
+                </div>
+                <div class="form-grid">
+                    <label for="nachricht">Nachricht *</label>
+                    <textarea name="nachricht" id="nachricht" rows="6" required></textarea>
+
+                </div>
+                <button type="submit" class="view-btn">Absenden</button>
+
             </form>
+
         </section>
     </main>
     <footer>&copy; 2026</footer>
